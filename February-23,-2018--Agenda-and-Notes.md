@@ -15,10 +15,11 @@ How to manage data production? Follow responsible data production guidelines….
 * How to save without affecting other users?
 * Create resource in hydroshare, save data and copy of jupyter notebook to resource
 
-For Observatory_Skagit_Observed_Streamflow.ipynb 
-1.	Add visualization – Claire’s code on Github
-2.	Teach how to change station, data type, time period 
-
+## Featured Workflows (supported by Jupyter Notebooks launched from HydroShare)
+#### Observatory_Skagit_Observed_Streamflow.ipynb 
+1.	To Do Add visualization – Claire’s code on Github
+2.	User versions created to change station, data type, time period 
+#### Observatory_Skagit_Observed_Climate.ipynb 
 
 
 	
