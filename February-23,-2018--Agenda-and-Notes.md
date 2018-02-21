@@ -1,3 +1,5 @@
+The goal of the  PREEVENTS Hydrology working group is to develop reproducible coupled modeling systems such that all team members can interact with model results.  Our working group meetings are effectively CyberTraining sessions to be sure everyone is on Github (at least one Commit to this repository per session), everyone is on Slack (so we can informally chat during and after the session), and so everyone is prepared to publish their model code and data on HydroShare with their journal publications.  The working group is open to UW researchers and students and collaborators, please note that we focus working group sessions on hydrology modeling data and topics (primarily PNW uses of DHSVM for the next few months).
+
 Goals for 10:30-12:00 Work Session: Practice using Github & HydroShare to access PREEVENTS data and models. Review download of observed streamflow, introduce climate data download notebook. 
 
 1. Manage Access
