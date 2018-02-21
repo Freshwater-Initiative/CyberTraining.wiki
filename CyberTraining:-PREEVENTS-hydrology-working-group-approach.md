@@ -12,14 +12,14 @@ Building knowledge, Cyberinfrastructure components, HydroShare-JH-Landlab workfl
 ## Work through Notebooks
 e.g. Get Observed Streamflow, Run Model, Diagnose Model
 
-## Tasks/Roles: 
+## Tasks/Roles 
 De-jargon the Conversation (List of Terms) 
 List painpoints and proposed solutions
 Updates to Github description of this workshop
 Develop PREEVENTS team communication on what we accomplished
 Build agenda for next working group meeting
 
-## Working Group Goals:
+## Working Group Goals
 Everyone is on Github - at least one Commit to this repository
 Everyone is on Slack - add to regular workflow when using HydroShare
 Everyone is on PREEVENTS Google Team Drive - update organization and file system
