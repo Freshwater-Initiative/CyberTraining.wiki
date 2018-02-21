@@ -1,4 +1,5 @@
-0. Practice using Github & HydroShare to access PREEVENTS data and models
+Goals for 10:30-12:00 Work Session: Practice using Github & HydroShare to access PREEVENTS data and models. Review download of observed streamflow, introduce climate data download notebook. 
+
 1. Manage Access
 *  Freshwater-Initiative organization on Git-Hub
 *  Landlab Channel on HydroShare.slack.com
