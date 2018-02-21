@@ -1,0 +1,24 @@
+0. Practice using Github & HydroShare to access PREEVENTS data and models
+1. Manage Access
+*  Freshwater-Initiative organization on Git-Hub
+*  Landlab Channel on HydroShare.slack.com
+*  Use  HydroShare.slack.com  to ask development team real-time JupyterHub server questions.  For HydroShare/CUAHSI Technical Support contact    help@cuahsi.org  or Submit a Request at https://cuahsi.zendesk.com/hc/en-us
+2. Vocabulary Review
+Define “software environment” and “modeling framework”; does DHVSM fit into software environment or modeling framework?;  Matlab, python are software environment ?
+3. Setting Team standards for reproducibility practices (PREEVENTS team, UW collaborators, publication readers). 
+How to manage data production? Follow responsible data production guidelines….what are responsible data production guidelines?
+4. How to open a notebook in jupyter hub, stop work, then start again at same place in notebook on a different computer. 
+* If opening notebook from hydroshare
+* If opening notebook directly in jupyterhub
+* How to clone or make a copy of notebook
+* How to save data or changes to jupyter notebook?
+* How to save without affecting other users?
+* Create resource in hydroshare, save data and copy of jupyter notebook to resource
+
+For Observatory_Skagit_Observed_Streamflow.ipynb 
+1.	Add visualization – Claire’s code on Github
+2.	Teach how to change station, data type, time period 
+
+
+
+	
