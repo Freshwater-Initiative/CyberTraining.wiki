@@ -10,3 +10,9 @@ We are working without a schedule, develop a schedule for PREEVENTS hydrology wo
 
 Jeff - create flow analysis library - include functions for bfi, annual low flow, CV, other flow metrics used for geomorphology and ecology
 
+Question: which new wrf data sets to add to OGH library?
+
+Question: What bias correction is appropriate for sub daily and event data? same as long-term daily data?
+
+
+
