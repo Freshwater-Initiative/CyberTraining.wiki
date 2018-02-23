@@ -16,3 +16,5 @@
 
 9. Add functions in OGH to access additional raw 12 km, raw WRF data and PNNL, NCAR 4 km data
 
+10. boiler plate code for plotting data
+
