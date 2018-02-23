@@ -8,3 +8,5 @@ Review TAUDEM function for delineating the contributing area for any point in a 
 
 We are working without a schedule, develop a schedule for PREEVENTS hydrology work
 
+Jeff - create flow analysis library - include functions for bfi, annual low flow, CV, other flow metrics used for geomorphology and ecology
+
