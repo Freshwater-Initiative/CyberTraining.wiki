@@ -3,8 +3,10 @@ stream flow notebook update:
 (2) Function that performs storm frequency analysis, hydrograph characteristics for each basin
 
 function [bfi qb_thresh Tb_avg Kavg Kms Kc] = HydRec(TS,Opt,Db,De);
+
 %
 %% HydRec Performs recession analysis using methods described in Sujono et al., 2004
+
 %
 %% OUTPUT
 % bfi - base flow index (sum base flow divided by sum total flow)
@@ -15,6 +17,7 @@ function [bfi qb_thresh Tb_avg Kavg Kms Kc] = HydRec(TS,Opt,Db,De);
 % Kc -  recession constant determined using correlation method
 %
 %
+
 %% INPUT
 % TS - time series of flow in following format: for each row [date in yrs,year, month, day, hr, min, Flow]
 % TS example using daily time step [[2006.42222222222,2006,6,2,0,0,17.0244430876309]
